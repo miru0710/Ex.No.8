@@ -7,7 +7,7 @@
 To demonstrate the ability of text-to-image generation tools to reproduce an existing image by crafting precise prompts. The goal is to identify key elements within the image and use these details to generate an image as close as possible to the original.
 
 ## Procedure:
-1.	Analyze the Given Image:
+1.	Analyze the Given Image
 ○	Examine the image carefully, noting key elements such as:
 ■	Objects/Subjects (e.g., people, animals, objects)
 ■	Colors (e.g., dominant hues, contrasts)
@@ -91,6 +91,10 @@ The generated image is expected to show a sunset over the ocean with rocks and m
 - **Similarities:** Both images should contain an ocean, rocky foreground, waves, and a colorful sunset.
 - **Differences:** The exact arrangement of rocks, wave patterns, cloud shapes, and color distribution may vary.
 - **Improvement:** Adding details about the foreground, lighting, reflections, and camera composition helps produce a closer visual match.
+Original Image:
+<img width="337" height="186" alt="image" src="https://github.com/user-attachments/assets/50fdd368-e56f-404b-9f01-fcd54a5dfd10" />
+
+
 
 ---
 
@@ -123,6 +127,10 @@ The generated image is expected to contain a small vintage robot surrounded by p
 - **Similarities:** Both images should show a vintage-style robot, painting tools, and an artistic workspace.
 - **Differences:** The robot's exact shape, mechanical details, paintbrush positions, and brushstroke patterns may differ.
 - **Improvement:** Specifying the robot's body colors, antennas, central position, background texture, and hand-painted style improves the resemblance.
+Original image:
+<img width="251" height="250" alt="Screenshot 2026-12-10 165933" src="https://github.com/user-attachments/assets/d9e1a816-6b73-45db-8b9a-b50caa57753b" />
+
+
 
 ---
 
